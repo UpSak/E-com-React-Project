@@ -1,0 +1,37 @@
+backend
+*authorisation - done
+*payment demo api
+*cart function - done * view - done *remove - done 
+*checkout - use stripe
+*wishlist function
+*logout function - done
+*account dashboard for both owner and user - done
+
+*user can see order history - done
+*user can change password
+
+*owner can add comics  - done, edit comics and remove //use soft delete
+*owner can see how much they made each month, daily, week and year and also overall - done
+*owner can see invoices/receipt -done
+
+frontend 
+*in login page add the link to register page
+-homepage
+*make homepage background change on hover - buttons must be inside the img
+*recommended comic of the month - slider
+*DC -slider
+*Marvel -slider
+*add footer
+
+
+to check
+-useeffect
+-review server status
+-filter()
+-recharts
+- settype
+- group by in psql
+
+
+-to start frontend cd e-com --> npm run dev
+-to start backedn cd server --> npm run start
